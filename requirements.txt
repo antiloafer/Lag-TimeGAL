@@ -1,0 +1,10 @@
+# Requires Python >= 3.11 (per MNE-Python >= 1.13)
+# Verified baseline environment: Python 3.14, MNE 1.13.2
+mne>=1.13
+numpy>=1.26
+scipy>=1.12
+matplotlib>=3.8
+scikit-learn>=1.4
+pooch>=1.7
+pymatreader>=0.0.32
+threadpoolctl>=3.2
